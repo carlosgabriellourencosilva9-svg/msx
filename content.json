@@ -1,0 +1,15 @@
+{
+  "headline": "Nuvio Web",
+  "action": "link:https://web.nuvio.tv",
+  "pages": [
+    {
+      "items": [
+        {
+          "layout": "0,0,12,6",
+          "headline": "Abrir Nuvio Web",
+          "action": "link:https://web.nuvio.tv"
+        }
+      ]
+    }
+  ]
+}
