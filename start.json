@@ -1,6 +1,6 @@
 {
-  "name": "Nuvio TV",
+  "name": "Nuvio Web",
   "version": "1.0.0",
-  "parameter": "link:https://web.nuvio.tv",
+  "parameter": "content:https://githubusercontent.com",
   "welcome": "none"
 }
