@@ -1,13 +1,13 @@
 {
   "headline": "Nuvio Web",
-  "action": "link:https://web.nuvio.tv",
+  "action": "link:https://carlosgabriellourencosilva9-svg.github.io/msx/zoom.html",
   "pages": [
     {
       "items": [
         {
           "layout": "0,0,12,6",
           "headline": "Abrir Nuvio Web",
-          "action": "link:https://web.nuvio.tv"
+          "action": "link:https://carlosgabriellourencosilva9-svg.github.io/msx/zoom.html"
         }
       ]
     }
